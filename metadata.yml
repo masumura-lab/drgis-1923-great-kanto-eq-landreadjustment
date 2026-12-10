@@ -1,7 +1,7 @@
 # 災害復興GISデータアーカイブ データセットのメタデータ
 # 現行サイト（masumura.ues.tmu.ac.jp/dr_gis）のダウンロードページの記載をもとに作成。
 
-id: drgis-kanto1923-landreadjustment
+id: drgis-1923-great-kanto-eq-landreadjustment
 title:
   ja: 関東大震災復興区画整理事業区域（東京市・横浜市）
   en: Land readjustment project areas for reconstruction after the 1923 Great Kanto Earthquake (Tokyo and Yokohama)
@@ -12,7 +12,7 @@ description:
     属性には、各地区の事業前（現形図）と事業後（換地図）の図面を閲覧できるURLを保持しています。
   en: |
     Polygons of the land readjustment project districts carried out under the Special City Planning Act (December 1923) for reconstruction after the 1923 Great Kanto Earthquake, covering Tokyo City and Yokohama City.
-event: kanto1923
+event: 1923-great-kanto-eq
 regions: [東京市, 横浜市]
 period: "1923-1930"
 version: 1.0.0
@@ -81,9 +81,9 @@ attributes:
     description: 図面へのURLに関するメモ
 
 extra_assets:                   # リリースに手動で添付する（150MB前後でリポジトリには入れない）
-  - name: drgis-kanto1923-landreadjustment_tokyo_kanchizu.tif
+  - name: drgis-1923-great-kanto-eq-landreadjustment_tokyo_kanchizu.tif
     description: 東京市の換地図（Cloud Optimized GeoTIFF）
-  - name: drgis-kanto1923-landreadjustment_yokohama_kanchizu.tif
+  - name: drgis-1923-great-kanto-eq-landreadjustment_yokohama_kanchizu.tif
     description: 横浜市の換地図（Cloud Optimized GeoTIFF）
 
 related_maps:

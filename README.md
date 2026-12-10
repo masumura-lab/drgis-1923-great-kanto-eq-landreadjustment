@@ -2,8 +2,8 @@
 
 [災害復興GISデータアーカイブ](https://masumura-lab.jp/dr_gis/) のデータセットです。
 
-- 最新版のダウンロード：[Releases](../../releases/latest)。常に `https://github.com/masumura-lab/drgis-kanto1923-landreadjustment/releases/latest/download/<ファイル名>` で最新版を取得できます
-- 解説ページ：https://masumura-lab.jp/dr_gis/datasets/drgis-kanto1923-landreadjustment/
+- 最新版のダウンロード：[Releases](../../releases/latest)。常に `https://github.com/masumura-lab/drgis-1923-great-kanto-eq-landreadjustment/releases/latest/download/<ファイル名>` で最新版を取得できます
+- 解説ページ：https://masumura-lab.jp/dr_gis/datasets/drgis-1923-great-kanto-eq-landreadjustment/
 - 更新履歴：[CHANGELOG.md](CHANGELOG.md)
 
 <!-- drgis:metadata:start -->
@@ -31,10 +31,10 @@
 
 | ファイル | 内容 | ジオメトリ |
 |---|---|---|
-| `drgis-kanto1923-landreadjustment.gpkg` のレイヤー `tokyo` / `drgis-kanto1923-landreadjustment_tokyo.geojson` | 東京市 | Polygon |
-| `drgis-kanto1923-landreadjustment.gpkg` のレイヤー `yokohama` / `drgis-kanto1923-landreadjustment_yokohama.geojson` | 横浜市 | Polygon |
-| `drgis-kanto1923-landreadjustment_tokyo_kanchizu.tif` | 東京市の換地図（Cloud Optimized GeoTIFF） | ラスタ |
-| `drgis-kanto1923-landreadjustment_yokohama_kanchizu.tif` | 横浜市の換地図（Cloud Optimized GeoTIFF） | ラスタ |
+| `drgis-1923-great-kanto-eq-landreadjustment.gpkg` のレイヤー `tokyo` / `drgis-1923-great-kanto-eq-landreadjustment_tokyo.geojson` | 東京市 | Polygon |
+| `drgis-1923-great-kanto-eq-landreadjustment.gpkg` のレイヤー `yokohama` / `drgis-1923-great-kanto-eq-landreadjustment_yokohama.geojson` | 横浜市 | Polygon |
+| `drgis-1923-great-kanto-eq-landreadjustment_tokyo_kanchizu.tif` | 東京市の換地図（Cloud Optimized GeoTIFF） | ラスタ |
+| `drgis-1923-great-kanto-eq-landreadjustment_yokohama_kanchizu.tif` | 横浜市の換地図（Cloud Optimized GeoTIFF） | ラスタ |
 
 ## 元のデータ（出典資料）
 

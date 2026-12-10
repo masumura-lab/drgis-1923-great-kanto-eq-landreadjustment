@@ -38,7 +38,7 @@
       "resource_type": "publication"
     },
     {
-      "identifier": "https://masumura-lab.jp/dr_gis/datasets/drgis-kanto1923-landreadjustment/",
+      "identifier": "https://masumura-lab.jp/dr_gis/datasets/drgis-1923-great-kanto-eq-landreadjustment/",
       "relation": "isDocumentedBy",
       "resource_type": "other"
     }
