@@ -1,5 +1,5 @@
 # 災害復興GISデータアーカイブ データセットのメタデータ
-# TODO の項目は、現行データを確認して埋める必要があります。
+# 現行サイト（masumura.ues.tmu.ac.jp/dr_gis）のダウンロードページの記載をもとに作成。
 
 id: drgis-kanto1923-landreadjustment
 title:
@@ -23,21 +23,31 @@ creators:
   - family_name: 益邑
     given_name: 明伸
     affiliation: 東京都立大学
-    # orcid: TODO
-contributors: []                # TODO: 「関東大震災に関する情報のGISデータ化・活用プロジェクト」のメンバー・協力者のうち、このデータに関わった方
+  - family_name: 佐々木
+    given_name: 里菜
+    affiliation: 東京都立大学
+  - family_name: 松澤
+    given_name: 智佳子
+    affiliation: 東京都立大学
+contributors: []
 
 license: CC-BY-4.0
 citation_text: 「災害復興に関するGISデータアーカイブ」データ
 
 sources:
+  - text: 復興事務局 編『帝都復興事業誌』土地區劃整理篇, 復興事務局, 昭和6年 より「東京土地区画整理図（整理後）」「横浜土地区画整理図（整理後）」（国立国会図書館デジタルコレクション）
+    url: https://dl.ndl.go.jp/pid/1466027
   - text: 大沢昌玄・岸井隆幸「災害復興土地区画整理事業の施行者に関する基礎的研究」『都市計画論文集』2013年, 48巻3号, pp.711-716
     doi: 10.11361/journalcpij.48.711
-  - text: 横浜市編『横浜復興誌』
+  - text: 大沢昌玄・伊東孝佑・伊東孝「関東大震災における横浜の復興土地区画整理事業に関する研究」『土木史研究講演集』2014年, Vol.34, pp.1-6
+    url: https://www.jsce.or.jp/library/open/proc/maglist2/00902/2014/mg01.htm
 method: |
-  TODO: 原図（換地図など）の入手元、ジオリファレンスとデジタイズの方法。
+  『帝都復興事業誌』土地區劃整理篇の「土地区画整理図（整理後）」をジオリファレンスしたラスタデータ（換地図GeoTIFF）をもとに、事業地区の範囲をトレースして作成した。
+  横浜市については、大沢・伊東・伊東（2014）にもとづき、13地区とは別に実施された山下町復興土地区画整理事業の区域を追加した。
 accuracy: |
-  TODO: 位置精度や判読上の注意点。
-crs: 6668                       # TODO: 現行データの座標系を確認
+  原図のジオリファレンスとトレースによる位置誤差を含む。面積はトレースしたポリゴンから計算したもので、事業面積とは一致しない。
+  図面からどの地区に帰属しているかが不明なエリアは、地区番号を 99 とした。
+crs: 6668                       # JGD2011（地理座標）
 
 files:
   - id: tokyo
@@ -49,13 +59,25 @@ files:
     title: 横浜市
     geometry_type: Polygon
 
-attributes:                     # TODO: 現行データの列名に合わせて書き直す
-  - name: name
+attributes:
+  - name: City
     type: string
-    description: 地区名
-  - name: kanchizu_url
+    description: 自治体（"Tokyo" / "Yokohama"）
+  - name: Number
+    type: integer
+    description: 地区番号（第一地区は 1、山下町地区は 14、帰属不明は 99）
+  - name: Name
+    type: string
+    description: 事業地区名（例：第一地区、山下町地区）
+  - name: genkeizu
     type: url
-    description: 換地図の画像URL
+    description: 事業前の図面（現形図）を閲覧できるURL。東京市は国立国会図書館デジタルコレクション
+  - name: kanchi
+    type: url
+    description: 事業後（換地後）の図面を閲覧できるURL。東京市は国立国会図書館デジタルコレクション、横浜市は横浜市ウェブサイト
+  - name: bikou
+    type: string
+    description: 図面へのURLに関するメモ
 
 extra_assets:                   # リリースに手動で添付する（150MB前後でリポジトリには入れない）
   - name: drgis-kanto1923-landreadjustment_tokyo_kanchizu.tif
@@ -67,5 +89,5 @@ related_maps:
   - title: 地図と振り返る関東大震災100年
     url: https://experience.arcgis.com/experience/b200443172c240b1b14bac79fb8e386b
 related_publications:
-  - text: 益邑明伸（2023）日本建築学会大会 発表, pp.34-37  # TODO: 正式な題目
+  - text: 益邑明伸（2023）日本建築学会大会 学術講演梗概集, pp.34-37  # TODO: 題目を記入
 keywords: [関東大震災, 震災復興, 土地区画整理事業, 東京, 横浜, GIS]
