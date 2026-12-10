@@ -1,0 +1,38 @@
+{
+  "upload_type": "dataset",
+  "title": "関東大震災復興区画整理事業区域（東京市・横浜市） / Land readjustment project areas for reconstruction after the 1923 Great Kanto Earthquake (Tokyo and Yokohama)",
+  "description": "<p>関東大震災からの復興において、特別都市計画法（1923年12月制定）に基づき実施された土地区画整理事業の施行地区を図示したデータです。</p><p>東京市は全65地区（3,098ha）のうち東京市長施行の50地区（2,486ha）、横浜市は全13地区（345ha）のうち横浜市長施行の7地区（179ha）を対象とし、横浜市については山下町土地区画整理事業の区域を含みます。</p><p>属性には各地区の換地図のURLを保持しています。</p><p>Polygons of the land readjustment project districts carried out under the Special City Planning Act (December 1923) for reconstruction after the 1923 Great Kanto Earthquake, covering Tokyo City and Yokohama City.</p><h4>出典資料 / Sources</h4><ul><li>大沢昌玄・岸井隆幸「災害復興土地区画整理事業の施行者に関する基礎的研究」『都市計画論文集』2013年, 48巻3号, pp.711-716</li><li>横浜市編『横浜復興誌』</li></ul>",
+  "creators": [
+    {
+      "name": "益邑, 明伸",
+      "affiliation": "東京都立大学"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "関東大震災",
+    "震災復興",
+    "土地区画整理事業",
+    "東京",
+    "横浜",
+    "GIS"
+  ],
+  "language": "jpn",
+  "communities": [
+    {
+      "identifier": "drgis-archive"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.11361/journalcpij.48.711",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://masumura-lab.jp/dr_gis/datasets/drgis-kanto1923-landreadjustment/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

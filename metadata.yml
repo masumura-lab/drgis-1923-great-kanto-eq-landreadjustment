@@ -1,0 +1,71 @@
+# 災害復興GISデータアーカイブ データセットのメタデータ
+# TODO の項目は、現行データを確認して埋める必要があります。
+
+id: drgis-kanto1923-landreadjustment
+title:
+  ja: 関東大震災復興区画整理事業区域（東京市・横浜市）
+  en: Land readjustment project areas for reconstruction after the 1923 Great Kanto Earthquake (Tokyo and Yokohama)
+description:
+  ja: |
+    関東大震災からの復興において、特別都市計画法（1923年12月制定）に基づき実施された土地区画整理事業の施行地区を図示したデータです。
+    東京市は全65地区（3,098ha）のうち東京市長施行の50地区（2,486ha）、横浜市は全13地区（345ha）のうち横浜市長施行の7地区（179ha）を対象とし、横浜市については山下町土地区画整理事業の区域を含みます。
+    属性には各地区の換地図のURLを保持しています。
+  en: |
+    Polygons of the land readjustment project districts carried out under the Special City Planning Act (December 1923) for reconstruction after the 1923 Great Kanto Earthquake, covering Tokyo City and Yokohama City.
+event: kanto1923
+regions: [東京市, 横浜市]
+period: "1923-1930"
+version: 1.0.0
+release_date: "2026-12-10"     # TODO: 実際の初回リリース日
+concept_doi: null
+
+creators:
+  - family_name: 益邑
+    given_name: 明伸
+    affiliation: 東京都立大学
+    # orcid: TODO
+contributors: []                # TODO: 「関東大震災に関する情報のGISデータ化・活用プロジェクト」のメンバー・協力者のうち、このデータに関わった方
+
+license: CC-BY-4.0
+citation_text: 「災害復興に関するGISデータアーカイブ」データ
+
+sources:
+  - text: 大沢昌玄・岸井隆幸「災害復興土地区画整理事業の施行者に関する基礎的研究」『都市計画論文集』2013年, 48巻3号, pp.711-716
+    doi: 10.11361/journalcpij.48.711
+  - text: 横浜市編『横浜復興誌』
+method: |
+  TODO: 原図（換地図など）の入手元、ジオリファレンスとデジタイズの方法。
+accuracy: |
+  TODO: 位置精度や判読上の注意点。
+crs: 6668                       # TODO: 現行データの座標系を確認
+
+files:
+  - id: tokyo
+    path: data/tokyo.geojson
+    title: 東京市
+    geometry_type: Polygon
+  - id: yokohama
+    path: data/yokohama.geojson
+    title: 横浜市
+    geometry_type: Polygon
+
+attributes:                     # TODO: 現行データの列名に合わせて書き直す
+  - name: name
+    type: string
+    description: 地区名
+  - name: kanchizu_url
+    type: url
+    description: 換地図の画像URL
+
+extra_assets:                   # リリースに手動で添付する（150MB前後でリポジトリには入れない）
+  - name: drgis-kanto1923-landreadjustment_tokyo_kanchizu.tif
+    description: 東京市の換地図（Cloud Optimized GeoTIFF）
+  - name: drgis-kanto1923-landreadjustment_yokohama_kanchizu.tif
+    description: 横浜市の換地図（Cloud Optimized GeoTIFF）
+
+related_maps:
+  - title: 地図と振り返る関東大震災100年
+    url: https://experience.arcgis.com/experience/b200443172c240b1b14bac79fb8e386b
+related_publications:
+  - text: 益邑明伸（2023）日本建築学会大会 発表, pp.34-37  # TODO: 正式な題目
+keywords: [関東大震災, 震災復興, 土地区画整理事業, 東京, 横浜, GIS]

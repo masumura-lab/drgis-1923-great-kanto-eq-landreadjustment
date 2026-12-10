@@ -1,0 +1,26 @@
+# このファイルは metadata.yml から自動生成されます。直接編集しないでください。
+cff-version: 1.2.0
+message: このデータを利用する場合は、以下のとおり引用してください。
+type: dataset
+title: 関東大震災復興区画整理事業区域（東京市・横浜市）
+abstract: '関東大震災からの復興において、特別都市計画法（1923年12月制定）に基づき実施された土地区画整理事業の施行地区を図示したデータです。
+
+  東京市は全65地区（3,098ha）のうち東京市長施行の50地区（2,486ha）、横浜市は全13地区（345ha）のうち横浜市長施行の7地区（179ha）を対象とし、横浜市については山下町土地区画整理事業の区域を含みます。
+
+  属性には各地区の換地図のURLを保持しています。'
+authors:
+- family-names: 益邑
+  given-names: 明伸
+  affiliation: 東京都立大学
+version: 1.0.0
+date-released: '2026-12-10'
+license: CC-BY-4.0
+keywords:
+- 関東大震災
+- 震災復興
+- 土地区画整理事業
+- 東京
+- 横浜
+- GIS
+url: https://masumura-lab.jp/dr_gis/datasets/drgis-kanto1923-landreadjustment/
+repository-code: https://github.com/masumura-lab/drgis-kanto1923-landreadjustment
