@@ -9,7 +9,7 @@ on:
 
 jobs:
   dataset:
-    uses: masumura-lab/drgis-workflows/.github/workflows/dataset.yml@v1
+    uses: masumura-lab/drgis-workflows/.github/workflows/dataset.yml@main  # v1 タグ作成後は @v1
     permissions:
       contents: write
     secrets: inherit
