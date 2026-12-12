@@ -80,11 +80,7 @@ attributes:
     type: string
     description: 図面へのURLに関するメモ
 
-extra_assets:                   # リリースに手動で添付する（150MB前後でリポジトリには入れない）
-  - name: drgis-1923-great-kanto-eq-landreadjustment_tokyo_kanchizu.tif
-    description: 東京市の換地図（Cloud Optimized GeoTIFF）
-  - name: drgis-1923-great-kanto-eq-landreadjustment_yokohama_kanchizu.tif
-    description: 横浜市の換地図（Cloud Optimized GeoTIFF）
+extra_assets: []                # ジオリファレンスした原図の画像（GeoTIFF）は公開しない（2026-12-12 決定）
 
 related_maps:
   - title: 地図と振り返る関東大震災100年

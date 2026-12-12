@@ -33,8 +33,6 @@
 |---|---|---|
 | `drgis-1923-great-kanto-eq-landreadjustment.gpkg` のレイヤー `tokyo` / `drgis-1923-great-kanto-eq-landreadjustment_tokyo.geojson` | 東京市 | Polygon |
 | `drgis-1923-great-kanto-eq-landreadjustment.gpkg` のレイヤー `yokohama` / `drgis-1923-great-kanto-eq-landreadjustment_yokohama.geojson` | 横浜市 | Polygon |
-| `drgis-1923-great-kanto-eq-landreadjustment_tokyo_kanchizu.tif` | 東京市の換地図（Cloud Optimized GeoTIFF） | ラスタ |
-| `drgis-1923-great-kanto-eq-landreadjustment_yokohama_kanchizu.tif` | 横浜市の換地図（Cloud Optimized GeoTIFF） | ラスタ |
 
 ## 元のデータ（出典資料）
 
