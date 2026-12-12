@@ -2,6 +2,7 @@
 
 ## 1.0.0 - 未リリース
 
+- ジオリファレンスした原図の画像（GeoTIFF）は公開しないこととし、添付予定から外した
 - GitHub での公開に移行。旧サイト（masumura.ues.tmu.ac.jp/dr_gis）の公開版をもとに、座標系を JGD2011（EPSG:6668）に統一
 - 東京市・横浜市とも2023年12月8日版をもとに、GIS ソフトが付けた列（OBJECTID, Shape_Length, Shape_Area）を削除
 
